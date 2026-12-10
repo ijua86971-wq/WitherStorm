@@ -1,0 +1,16 @@
+storm:
+  max-health: 1000.0          # max 2000
+  auto-escalate-seconds: 90   # storm goes up a phase at least this often, even if nobody hurts it
+  destroy-blocks: true
+
+apocalypse:
+  target-player: "Uij100"
+  fallback-to-random-player: true   # if Uij100 is offline, pick a random player
+  moon-fall-seconds: 25
+  remains-wait-seconds: 15
+  wipe-ms-per-tick: 30              # lower = less lag, slower wipe
+  destroy-bedrock: true
+  hole-growth-per-tick: 0.03        # how fast the black hole grows
+  gg-seconds: 8                     # how long GG shows before the ending
+  after-gg: KICK                    # KICK, KILL or NONE
+  shutdown-server-after-gg: false

@@ -1,0 +1,15 @@
+name: WitherStorm
+main: dev.witherstorm.WitherStormPlugin
+version: 1.0.0
+api-version: '26.3'
+description: 15 phase Wither Storm summoned with a command block instead of the middle skull.
+commands:
+  witherstorm:
+    description: Admin commands for the Wither Storm
+    usage: /witherstorm <summon|phase <1-15>|kill|reload>
+    permission: witherstorm.admin
+permissions:
+  witherstorm.admin:
+    default: op
+  witherstorm.summon:
+    default: op
